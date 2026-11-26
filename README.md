@@ -1,6 +1,6 @@
 # VitalSense – AI-Based Personal Health Monitoring System
 
-Capstone project · Guide: M. Shilpa N · Team: Shifa Maheen, E Karthik, D Rithwik, Manali Reddy
+Capstone project · Guide: M. Shilpa N · Team: Shifa Maheen,Saniya Begum,E Karthik, D Rithwik, Manali Reddy
 
 Track heart rate, blood pressure, glucose, SpO₂, temperature, sleep and steps. The backend learns each
 user's personal baseline, flags unusual readings, computes an explainable risk indicator and generates
